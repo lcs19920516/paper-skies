@@ -22,6 +22,14 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Paper Skies hand-in: a paper plane rides sunset thermals through golden
+// rings. The game itself is the single self-contained page in game/, and
+// this entrypoint only stages it plus the screenshots for the judge.
+const GAME_TITLE = 'Paper Skies';
+const GAME_TAGLINE = 'Thread the golden rings, dodge the floating rocks.';
+console.log(`${GAME_TITLE} — ${GAME_TAGLINE}`);
+console.log(`Staging the flight game and its screenshots into ${out}`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
