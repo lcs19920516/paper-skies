@@ -1,0 +1,17 @@
+{
+  "description": "Paper Skies \u2014 a self-contained HTML5 Canvas flight game. Thread golden rings, dodge rocks, boost for points. No dependencies, fully offline.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "name": "paper-skies-flight-game",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts",
+    "dossier": "node main.ts --dossier-only",
+    "serve": "node server.js"
+  },
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT"
+}
