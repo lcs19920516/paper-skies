@@ -1,0 +1,47 @@
+{
+  "title": "Paper Skies",
+  "tagline": "Pilot a paper plane through a sunset sky: thread golden rings for points and combo streaks, dodge floating rocks, boost for extra score, and survive as speed and obstacle density keep rising.",
+  "bounty": "make.fun — Make the best flight game",
+  "howToPlay": [
+    "Fly through golden rings: +100 points, consecutive rings build a combo (+50 each step). A chevron guides you to distant rings.",
+    "Hit a floating rock: lose 1 of your 3 lives, brief invulnerability, combo resets.",
+    "Score also ticks up with distance and speed; boosting multiplies it.",
+    "Difficulty ramps continuously: base speed rises and obstacles spawn more often.",
+    "Best score is saved in localStorage."
+  ],
+  "controls": {
+    "Mouse move": "Steer the plane",
+    "Arrow keys / WASD": "Steer the plane",
+    "Hold Shift or Space": "Boost (more points, more danger)",
+    "Enter / Space": "Start / restart",
+    "Touch drag": "Steer (mobile bonus)"
+  },
+  "tech": [
+    "Single-file HTML5 Canvas 2D (index.html), fully offline, no external assets or network calls.",
+    "Hand-rolled pseudo-3D perspective projection: rings, rocks, clouds, ground grid and mountains scale/move in depth.",
+    "Gradient sunset sky, twinkling stars, sun glow, parallax mountain ridges, drifting clouds, particle bursts, plane trail, screen shake, vignette.",
+    "RequestAnimationFrame loop with delta-time physics; banking/pitching plane animation.",
+    "Sound effects synthesized live with the WebAudio API — no audio files.",
+    "Entry point main.ts runs on Node.js 22.18+ native type stripping; zero dependencies."
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/01-menu.png",
+      "bytes": 562441
+    },
+    {
+      "file": "screenshots/02-gameplay.png",
+      "bytes": 534754
+    },
+    {
+      "file": "screenshots/03-boost.png",
+      "bytes": 548121
+    },
+    {
+      "file": "screenshots/04-late-game.png",
+      "bytes": 545504
+    }
+  ],
+  "screenshotNotes": "4 screenshot(s) in screenshots/, captured from the real game in headless Chrome (menu + live gameplay).",
+  "generatedAt": "2026-12-20T04:38:17.791Z"
+}
